@@ -1,0 +1,30 @@
+.contenedor{
+    height: auto;
+    width: 100%;
+    background-color: blue;
+    border: 2px solid black;
+}
+.caja1{
+    height: 90px;
+    width: 90px;
+    background-color:aqua;
+    border: 2px solid black;
+    margin: 3px;
+    display: inline-block;
+}
+.caja2{
+    height: 90px;
+    width: 90px;
+    background-color: yellow;
+    border: 2px solid black;
+    margin: 3px;
+    display: inline-block;
+}
+.caja3{
+    height: 90px;
+    width: 90px;
+    background-color: red;
+    border: 2px solid black;
+    margin: 3px;
+    display: inline-block;
+}
